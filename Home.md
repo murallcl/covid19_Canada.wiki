@@ -1,21 +1,45 @@
 # COVID-19 in Canada - data and epidemiological modelling
 
-Early outbreak analysis: estimating epidemiological parameters.
-Ongoing work
+Early outbreak analysis: estimating epidemiological parameters.  
+This is for research and educational purposes only, not decision-making advice.  
+Ongoing work. Feedback welcome!
 
 Carmen Lia Murall, PhD  
-April 2020  
+April 2020 
+  
   
 ## 1. State of the epidemic as of April 4th, 2020  
 **Nation-wide**  
 ![image](https://github.com/liachica/covid19_Canada/blob/master/data_CA_Apr4.png)  
-[link](/covid19_Canada/data_CA_Apr4.png)
-  
+
+According to the Public Health Agency of Canada (PHAC) the beginning of community spread was detected around the 28th of Feb [ref1]. Otherwise most of cases in the early part of the epidemic are due to travel importations of the virus.  
+The shaded region is when the numbers are less reliable (due to backlogs and lags of reporting).  
+The sudden jump in incidence cases is mostly due to Quebec's surge in numbers (see below).
   
 **Provincial (some examples)**
+![image](https://github.com/liachica/covid19_Canada/blob/master/data_QC_Apr1.png)  
+
+Quebec called a public health emergency, closing schools and businesses, a week after spring break (which was held the week of March 3rd, earlier than the rest of Canada). The return of spring breakers and the repatriation of snowbirds (Canadians living in warmer climates over the winter) lead to many importations while at the same time Quebec ramped up its testing capacity. Together, this lead to a surge in cases announced Mar 23rd.  
+
+![image](https://github.com/liachica/covid19_Canada/blob/master/data_ON_Apr1.png)  
+
+Ontario was one of the first provinces to see cases. The rate of importations has begun to slow (after borders closed), implying most of the new cases we will see from now on are from local spread. Ontario is sharing individual-level data publicly [ref2], which includes if cases are travel-related.  
+
+## 2. Estimating the effective reproductive number, Re
+Given that the federal and provincial governments implemented control measures early on in the epidemic, estimating R0 is really estimating the effective reproductive number, Re. There are various methods for doing this. One uses incidence data and the generation time (which is approximated with the serial interval instead). Using the package R0 in R [ref3,ref4] and a maximum likelihood method, we get and overall Re for Canada (using data up to March 25th):  
+Re = 1.78 [1.67 - 1.89]      code [Here](https://github.com/liachica/covid19_Canada/blob/master/R0_estimation_fromIncidenceData_git.R)
+
+For more on R0 and Re estimation, and how this was done for France, please see the work by the ETE team from the CNRS [Here](http://alizon.ouvaton.org./Report1_R0_France.html)
+
+  
 
 
 ## Data sources
 
 ## References
+1. PHAC epi report pdf link
+2. ON website - data spreadsheets for download
+3. software package by Obadia, T., Haneef, R. & Boëlle, P. The R0 package: a toolbox [link](https://cran.r-project.org/web/packages/R0/index.html)
+4. Obadia, Haneef and Boëlle (2012) The R0 package: a toolbox to estimate reproduction numbers for epidemic outbreaks, BMC Medical Inforamtics and Decision Making, 12:147
+
 
