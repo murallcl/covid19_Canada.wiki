@@ -5,7 +5,7 @@ This is for research and educational purposes only, not decision-making advice.
 Ongoing work. Feedback welcome!
 
 Carmen Lia Murall, PhD  
-Jessica Abbate, PhD  
+contributors: Jessica Abbate, PhD  
 April 2020 
   
   
