@@ -36,7 +36,7 @@ Here we plot the temporal variation of Re for Canada, Toronto and Montreal. Note
 ![image](https://github.com/liachica/covid19_Canada/blob/master/Rt_estimates.png)
 
 
-After the surge of cases from the main importation events mid March, the R(t) will settle down to a more realistic value for SARS-COV2, which has been estimated below 3. 
+In Montreal, after the surge of cases from the main importation events mid March, the R(t) will settle down to a more realistic value for SARS-COV2, which has been estimated below 3. 
 
 ## Data sources
 
