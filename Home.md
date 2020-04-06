@@ -6,7 +6,7 @@ Ongoing work
 Carmen Lia Murall, PhD  
 April 2020  
   
-## 1. State of epidemic as of April 4th, 2020  
+## 1. State of the epidemic as of April 4th, 2020  
 **Nation-wide**  
 
   
@@ -14,4 +14,7 @@ April 2020
 **Provincial (some examples)**
 
 
+## Data sources
+
+## References
 
