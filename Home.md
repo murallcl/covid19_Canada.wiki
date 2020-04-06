@@ -26,13 +26,17 @@ Quebec called a public health emergency, closing schools and businesses, a week 
 Ontario was one of the first provinces to see cases. The rate of importations has begun to slow (after borders closed), implying most of the new cases we will see from now on are from local spread. Ontario is sharing individual-level data publicly [ref2], which includes if cases are travel-related.  
 
 ## 2. Estimating the effective reproductive number, Re
-Given that the federal and provincial governments implemented control measures early on in the epidemic, estimating R0 is really estimating the effective reproductive number, Re. There are various methods for doing this. One uses incidence data and the generation time (which is approximated with the serial interval instead). Using the package R0 in R [ref3,ref4] and a maximum likelihood method, we get and overall Re for Canada (using data up to March 25th):  
+Given that the federal and provincial governments implemented control measures early on in the epidemic, estimating R0 is really estimating the effective reproductive number, Re. There are various methods for doing this. One uses incidence data and the generation time (which is approximated with the serial interval instead). Using the package R0 in R [ref3, ref4] and maximum likelihood, we get an overall Re for Canada (with data up to March 25th):  
 Re = 1.78 [1.67 - 1.89]      code [Here](https://github.com/liachica/covid19_Canada/blob/master/R0_estimation_fromIncidenceData_git.R)
 
-For more on R0 and Re estimation, and how this was done for France, please see the work by the ETE team from the CNRS [Here](http://alizon.ouvaton.org./Report1_R0_France.html)
+For more on R0 and Re estimation, and how this was done for France, please see work by the ETE team from the CNRS [Here](http://alizon.ouvaton.org./Report1_R0_France.html)  
 
-  
+Here we plot the temporal variation of Re for Canada, Toronto and Montreal. Note that the last three to five days are not that reliable as there are lags in reporting.  
 
+![image](https://github.com/liachica/covid19_Canada/blob/master/Rt_estimates.png)
+
+
+After the surge of cases from the main importation events mid March, the R(t) will settle down to a more realistic value for SARS-COV2, which has been estimated below 3. 
 
 ## Data sources
 
