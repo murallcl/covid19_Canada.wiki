@@ -4,7 +4,8 @@ Early outbreak analysis: estimating epidemiological parameters.
 This is for research and educational purposes only, not decision-making advice.  
 Ongoing work. Feedback welcome!
 
-Carmen Lia Murall, PhD  
+Carmen Lia Murall, PhD
+Jessica Abbate, PhD  
 April 2020 
   
   
