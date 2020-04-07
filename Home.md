@@ -52,6 +52,8 @@ The R0 in the figure is from the next-generation method [ref7] with the paramete
 
 Also, the model estimates the R0's for each class, R0i = 2.2, R0a = 2.1, R0p = 1.8, and estimates around 50% of cases are  asymptomatic, and the recovery rate of asymptomatics is around 2.7 days. 
 
+Note: model fitting and parameter estimation is work in progress, values will change.
+
 
 ## Data sources  
 * National overall numbers: PHAC https://www.canada.ca/en/public-health/services/diseases/2019-novel-coronavirus-infection/health-professionals/epidemiological-summary-covid-19-cases.html
