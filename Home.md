@@ -48,12 +48,16 @@ A stochastic version of this model was used to infer parameters. We used maximum
 
 ![image](https://github.com/liachica/covid19_Canada/blob/master/fit_SEPIAR_casesndeaths_singlefit_pois.png)
  
-The R0 quoted here, is really the overall Re, since Canada implemented control measures early in the epidemic (the R0 in the figure is from the next-generation method and with the parameter estimates from the model fitting).
+The R0 in the figure is from the next-generation method [ref7] with the parameter estimates from the model fitting.
 
 Also, the model estimates the R0's for each class, R0i = 2.2, R0a = 2.1, R0p = 1.8, and estimates around 50% of cases are  asymptomatic, and the recovery rate of asymptomatics is around 2.7 days. 
 
 
-## Data sources
+## Data sources  
+* National overall numbers: PHAC https://www.canada.ca/en/public-health/services/diseases/2019-novel-coronavirus-infection/health-professionals/epidemiological-summary-covid-19-cases.html
+* National individual-level data: https://virihealth.com/ and https://art-bd.shinyapps.io/covid19canada/
+* Ontario individual-level data: ON gov https://data.ontario.ca/dataset/confirmed-positive-cases-of-covid-19-in-ontario
+* Quebec individual-level data: scrapped off QC gov site by https://github.com/sahirbhatnagar/covid19/tree/master/data
 
 ## References
 1. PHAC COVID-19 epidemiology report https://www.canada.ca/content/dam/phac-aspc/documents/services/diseases/2019-novel-coronavirus-infection/en-surv-covid19-epi-update-2020-04-06.pdf
@@ -61,5 +65,6 @@ Also, the model estimates the R0's for each class, R0i = 2.2, R0a = 2.1, R0p = 1
 3. software package by Obadia, T., Haneef, R. & Boëlle, P. The R0 package: a toolbox [link](https://cran.r-project.org/web/packages/R0/index.html)
 4. Obadia, Haneef and Boëlle (2012) The R0 package: a toolbox to estimate reproduction numbers for epidemic outbreaks, BMC Medical Informatics and Decision Making, 12:147
 5. Serial interval data was taken from Nishiura et al. (2020) International Journal of Infectious Diseases.
-
+6. pomp: Statistical inference for partially-observed Markov processes, R package by AA King. https://kingaa.github.io/pomp/ 
+7. Heffernan et al. (2005) J R Soc Interface 2(4):281 and Diekmann et al. (2010) J R Soc Interface 7(47):873
 
