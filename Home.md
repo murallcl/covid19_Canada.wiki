@@ -40,8 +40,17 @@ Here we plot the temporal variation of Re for Canada, Toronto and Montreal. Note
 In Montreal, after the surge of cases from the main importation events mid March, the R(t) will settle down to a more realistic value for SARS-COV2, which has been estimated below 3. 
 
 ## 2. Estimating epidemiological parameters from model fitting  
-Early outbreak data can be fit using stochastic epidemic models in order to estimate key parameters, e.g. R0.
-Using a SEIR like model, we modify it to include pre-symptomatic and asymptomatic transmission (both appear to be important to SARS-COV2 transmission). The schematic for this kind of model is:
+Early outbreak data can be fit by stochastic epidemiological models in order to estimate key parameters, e.g. R0.
+We modify an SEIR model to include pre-symptomatic and asymptomatic transmission, since both appear to be important to SARS-COV2 transmission. The schematic for this model is:
+![image](https://github.com/liachica/covid19_Canada/blob/master/model_schematic.png)
+
+A stochastic version of this model was used to infer parameters. We used maximum likelihood estimation and trajectory matching, while assuming the measurement error follows a Poisson distribution. Fitting and model trajectories were performed using pomp and deSolve packages in R [ref6].
+
+![image](https://github.com/liachica/covid19_Canada/blob/master/fit_SEPIAR_casesndeaths_singlefit_pois.png)
+ 
+The R0 quoted here, is really the overall Re, since Canada implemented control measures early in the epidemic (the R0 in the figure is from the next-generation method and with the parameter estimates from the model fitting).
+
+Also, the model estimates the R0's for each class, R0i = 2.2, R0a = 2.1, R0p = 1.8, and estimates around 50% of cases are  asymptomatic, and the recovery rate of asymptomatics is around 2.7 days. 
 
 
 ## Data sources
@@ -50,7 +59,7 @@ Using a SEIR like model, we modify it to include pre-symptomatic and asymptomati
 1. PHAC COVID-19 epidemiology report https://www.canada.ca/content/dam/phac-aspc/documents/services/diseases/2019-novel-coronavirus-infection/en-surv-covid19-epi-update-2020-04-06.pdf
 2. ON website - data spreadsheets for download https://data.ontario.ca/dataset/confirmed-positive-cases-of-covid-19-in-ontario
 3. software package by Obadia, T., Haneef, R. & Boëlle, P. The R0 package: a toolbox [link](https://cran.r-project.org/web/packages/R0/index.html)
-4. Obadia, Haneef and Boëlle (2012) The R0 package: a toolbox to estimate reproduction numbers for epidemic outbreaks, BMC Medical Inforamtics and Decision Making, 12:147
+4. Obadia, Haneef and Boëlle (2012) The R0 package: a toolbox to estimate reproduction numbers for epidemic outbreaks, BMC Medical Informatics and Decision Making, 12:147
 5. Serial interval data was taken from Nishiura et al. (2020) International Journal of Infectious Diseases.
 
 
