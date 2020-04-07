@@ -27,7 +27,7 @@ Quebec called a public health emergency, closing schools and businesses, a week 
 Ontario was one of the first provinces to see cases. The rate of importations has begun to slow (after borders closed), implying most of the new cases we will see from now on are from local spread. Ontario is sharing individual-level data publicly [ref2], which includes if cases are travel-related.  
 
 ## 2. Estimating the effective reproductive number, Re
-Given that the federal and provincial governments implemented control measures early on in the epidemic, estimating R0 is really estimating the effective reproductive number, Re. There are various methods for doing this. One uses incidence data and the generation time (which is approximated with the serial interval instead). Using the package R0 in R [ref3, ref4] and maximum likelihood, we get an overall Re for Canada (with data up to March 25th):  
+Given that the federal and provincial governments implemented control measures early on in the epidemic, estimating R0 is really estimating the effective reproductive number, Re. There are various methods for doing this. One uses incidence data and the generation time (which is approximated with the serial interval instead). Using the package R0 in R [ref3, ref4] maximum likelihood, and a serial interval for COVID-19 [ref5], we get an overall Re for Canada (with data up to March 25th):  
 Re = 1.78 [1.67 - 1.89]      code [Here](https://github.com/liachica/covid19_Canada/blob/master/R0_estimation_fromIncidenceData_git.R)
 
 For more on R0 and Re estimation, and how this was done for France, please see work by the ETE team from the CNRS [Here](http://alizon.ouvaton.org./Report1_R0_France.html)  
@@ -39,12 +39,18 @@ Here we plot the temporal variation of Re for Canada, Toronto and Montreal. Note
 
 In Montreal, after the surge of cases from the main importation events mid March, the R(t) will settle down to a more realistic value for SARS-COV2, which has been estimated below 3. 
 
+## 2. Estimating epidemiological parameters from model fitting  
+Early outbreak data can be fit using stochastic epidemic models in order to estimate key parameters, e.g. R0.
+Using a SEIR like model, we modify it to include pre-symptomatic and asymptomatic transmission (both appear to be important to SARS-COV2 transmission). The schematic for this kind of model is:
+
+
 ## Data sources
 
 ## References
-1. PHAC epi report pdf link
-2. ON website - data spreadsheets for download
+1. PHAC COVID-19 epidemiology report https://www.canada.ca/content/dam/phac-aspc/documents/services/diseases/2019-novel-coronavirus-infection/en-surv-covid19-epi-update-2020-04-06.pdf
+2. ON website - data spreadsheets for download https://data.ontario.ca/dataset/confirmed-positive-cases-of-covid-19-in-ontario
 3. software package by Obadia, T., Haneef, R. & Boëlle, P. The R0 package: a toolbox [link](https://cran.r-project.org/web/packages/R0/index.html)
 4. Obadia, Haneef and Boëlle (2012) The R0 package: a toolbox to estimate reproduction numbers for epidemic outbreaks, BMC Medical Inforamtics and Decision Making, 12:147
+5. Serial interval data was taken from Nishiura et al. (2020) International Journal of Infectious Diseases.
 
 
