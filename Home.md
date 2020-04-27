@@ -5,11 +5,14 @@ This is for research and educational purposes only, not decision-making advice.
 Ongoing work. Feedback welcome!
 
 Carmen Lia Murall, PhD  
-contributors: Jessica Abbate, PhD  
+contributors: Masih M. Saber PhD, Jonathan Dushoff PhD, Jessica Abbate PhD, Jesse Shapiro PhD  
 April 2020 
   
   
-## 1. State of the epidemic as of April 4th, 2020  
+## 1. State of the epidemic    
+
+**<ins>April 4th, 2020</ins>**   
+
 **Nation-wide**  
 ![image](https://github.com/liachica/covid19_Canada/blob/master/data_CA_Apr4.png)  
 
@@ -24,9 +27,20 @@ Quebec called a public health emergency, closing schools and businesses, a week 
 
 ![image](https://github.com/liachica/covid19_Canada/blob/master/data_ON_Apr1.png)  
 
-Ontario was one of the first provinces to see cases. The rate of importations has begun to slow (after borders closed), implying most of the new cases we will see from now on are from local spread. Ontario is sharing individual-level data publicly [ref2], which includes if cases are travel-related.  
+Ontario was one of the first provinces to see cases. The rate of importations has begun to slow (after borders closed), implying most of the new cases we will see from now on are from local spread. Ontario is sharing individual-level data publicly [ref2], which includes if cases are travel-related.    
+
+**<ins>April 14th, 2020</ins>**     
+Cumulative cases   
+![image](https://github.com/liachica/covid19_Canada/blob/master/cum_cases_CA_apr14.png)   
+
+Incidence cases 
+![image](https://github.com/liachica/covid19_Canada/blob/master/inc_cases_CA_Apr14.png)  
+
 
 ## 2. Estimating the effective reproductive number, Re
+
+**<ins>April 4th, 2020</ins>**   
+
 Given that the federal and provincial governments implemented control measures early on in the epidemic, estimating R0 is really estimating the effective reproductive number, Re. There are various methods for doing this. One uses incidence data and the generation time (which is approximated with the serial interval instead). Using the package R0 in R [ref3, ref4] maximum likelihood, and a serial interval for COVID-19 [ref5], we get an overall Re for Canada (with data up to March 25th):  
 Re = 1.78 [1.67 - 1.89]      code [Here](https://github.com/liachica/covid19_Canada/blob/master/R0_estimation_fromIncidenceData_git.R)
 
@@ -39,7 +53,11 @@ Here we plot the temporal variation of Re for Canada, Toronto and Montreal. Note
 
 In Montreal, after the surge of cases from the main importation events mid March, the R(t) will settle down to a more realistic value for SARS-COV2, which has been estimated below 3. 
 
-## 2. Estimating epidemiological parameters from model fitting  
+**<ins>April 14th, 2020</ins>**   
+
+
+## 3. Estimating epidemiological parameters from model fitting  
+
 Early outbreak data can be fit by stochastic epidemiological models in order to estimate key parameters, e.g. R0.
 We modify an SEIR model to include pre-symptomatic and asymptomatic transmission, since both appear to be important to SARS-COV2 transmission. The schematic for this model is:
 ![image](https://github.com/liachica/covid19_Canada/blob/master/model_schematic.png)
