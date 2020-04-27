@@ -53,7 +53,7 @@ Here we plot the temporal variation of Re for Canada, Toronto and Montreal. Note
 
 In Montreal, after the surge of cases from the main importation events mid March, the R(t) will settle down to a more realistic value for SARS-COV2, which has been estimated below 3. 
 
-**<ins>April 14th, 2020</ins>**   
+   
 
 
 ## 3. Estimating epidemiological parameters from model fitting  
